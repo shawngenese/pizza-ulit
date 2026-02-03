@@ -1,24 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\rens-1c\\activityNanaman\\activityNanaman\\activityNanaman.csproj": {}
+    "C:\\Users\\ay\\source\\repos\\PizzaUlit\\activityNanaman\\activityNanaman\\activityNanaman.csproj": {}
   },
   "projects": {
-    "C:\\rens-1c\\activityNanaman\\activityNanaman\\activityNanaman.csproj": {
+    "C:\\Users\\ay\\source\\repos\\PizzaUlit\\activityNanaman\\activityNanaman\\activityNanaman.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\rens-1c\\activityNanaman\\activityNanaman\\activityNanaman.csproj",
+        "projectUniqueName": "C:\\Users\\ay\\source\\repos\\PizzaUlit\\activityNanaman\\activityNanaman\\activityNanaman.csproj",
         "projectName": "activityNanaman",
-        "projectPath": "C:\\rens-1c\\activityNanaman\\activityNanaman\\activityNanaman.csproj",
-        "packagesPath": "C:\\Users\\CL2~PC15\\.nuget\\packages\\",
-        "outputPath": "C:\\rens-1c\\activityNanaman\\activityNanaman\\obj\\",
+        "projectPath": "C:\\Users\\ay\\source\\repos\\PizzaUlit\\activityNanaman\\activityNanaman\\activityNanaman.csproj",
+        "packagesPath": "C:\\Users\\ay\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\ay\\source\\repos\\PizzaUlit\\activityNanaman\\activityNanaman\\obj\\",
         "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
         "configFilePaths": [
-          "C:\\Users\\CL2~PC15\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Users\\ay\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
@@ -26,7 +22,6 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -45,7 +40,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "10.0.100"
       },
       "frameworks": {
         "net8.0-windows7.0": {
@@ -69,7 +64,7 @@
               "privateAssets": "none"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.300/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.102/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

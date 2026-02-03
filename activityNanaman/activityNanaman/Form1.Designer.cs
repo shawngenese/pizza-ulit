@@ -73,7 +73,7 @@
             panel1.Controls.Add(rdoHawaiian);
             panel1.Controls.Add(label1);
             panel1.Enabled = false;
-            panel1.Location = new Point(12, 19);
+            panel1.Location = new Point(12, 22);
             panel1.Name = "panel1";
             panel1.Size = new Size(467, 111);
             panel1.TabIndex = 0;
@@ -133,7 +133,7 @@
             panel2.Controls.Add(cbCheese);
             panel2.Controls.Add(label2);
             panel2.Enabled = false;
-            panel2.Location = new Point(12, 140);
+            panel2.Location = new Point(12, 143);
             panel2.Name = "panel2";
             panel2.Size = new Size(279, 111);
             panel2.TabIndex = 1;
@@ -200,7 +200,7 @@
             panel3.Controls.Add(rdoSmall);
             panel3.Controls.Add(label3);
             panel3.Enabled = false;
-            panel3.Location = new Point(297, 140);
+            panel3.Location = new Point(297, 143);
             panel3.Name = "panel3";
             panel3.Size = new Size(182, 111);
             panel3.TabIndex = 2;
@@ -262,7 +262,7 @@
             groupBox1.Controls.Add(label5);
             groupBox1.Controls.Add(label4);
             groupBox1.Enabled = false;
-            groupBox1.Location = new Point(12, 257);
+            groupBox1.Location = new Point(12, 260);
             groupBox1.Name = "groupBox1";
             groupBox1.Size = new Size(467, 155);
             groupBox1.TabIndex = 3;
@@ -271,7 +271,10 @@
             // 
             // btnPay
             // 
-            btnPay.BackColor = SystemColors.ActiveCaption;
+            btnPay.BackColor = SystemColors.GradientActiveCaption;
+            btnPay.FlatStyle = FlatStyle.Popup;
+            btnPay.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            btnPay.ForeColor = SystemColors.WindowText;
             btnPay.Location = new Point(348, 103);
             btnPay.Name = "btnPay";
             btnPay.Size = new Size(86, 27);
@@ -336,8 +339,10 @@
             // 
             // btnStart
             // 
-            btnStart.BackColor = SystemColors.ActiveCaption;
-            btnStart.Location = new Point(23, 429);
+            btnStart.BackColor = SystemColors.GradientActiveCaption;
+            btnStart.FlatStyle = FlatStyle.Popup;
+            btnStart.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            btnStart.Location = new Point(23, 432);
             btnStart.Name = "btnStart";
             btnStart.Size = new Size(139, 39);
             btnStart.TabIndex = 4;
@@ -347,8 +352,10 @@
             // 
             // btnCompute
             // 
-            btnCompute.BackColor = SystemColors.ActiveCaption;
-            btnCompute.Location = new Point(175, 429);
+            btnCompute.BackColor = SystemColors.GradientActiveCaption;
+            btnCompute.FlatStyle = FlatStyle.Popup;
+            btnCompute.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            btnCompute.Location = new Point(175, 432);
             btnCompute.Name = "btnCompute";
             btnCompute.Size = new Size(139, 39);
             btnCompute.TabIndex = 5;
@@ -358,8 +365,10 @@
             // 
             // btnEnd
             // 
-            btnEnd.BackColor = SystemColors.ActiveCaption;
-            btnEnd.Location = new Point(325, 429);
+            btnEnd.BackColor = SystemColors.GradientActiveCaption;
+            btnEnd.FlatStyle = FlatStyle.Popup;
+            btnEnd.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            btnEnd.Location = new Point(325, 432);
             btnEnd.Name = "btnEnd";
             btnEnd.Size = new Size(139, 39);
             btnEnd.TabIndex = 6;
@@ -380,18 +389,20 @@
             // label8
             // 
             label8.AutoSize = true;
-            label8.Location = new Point(299, 14);
+            label8.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            label8.Location = new Point(255, 14);
             label8.Name = "label8";
-            label8.Size = new Size(178, 15);
+            label8.Size = new Size(228, 19);
             label8.TabIndex = 9;
             label8.Text = "Developed by: Genese, Shawn G.";
             // 
             // label7
             // 
             label7.AutoSize = true;
-            label7.Location = new Point(9, 1);
+            label7.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            label7.Location = new Point(12, 4);
             label7.Name = "label7";
-            label7.Size = new Size(157, 15);
+            label7.Size = new Size(166, 15);
             label7.TabIndex = 8;
             label7.Text = "Pizza House - Shawn Genese";
             // 
@@ -399,7 +410,7 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = SystemColors.ControlLight;
+            BackColor = SystemColors.GradientActiveCaption;
             ClientSize = new Size(491, 541);
             Controls.Add(label7);
             Controls.Add(panel4);

@@ -1,0 +1,14 @@
+# Visual Studio folders
+.vs/
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.vscode/
+
+# Temp or backup files
+*.log
+*.tmp
+*.bak

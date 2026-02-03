@@ -94,6 +94,21 @@ namespace activityNanaman
             groupBox1.Enabled = false;
             btnStart.Visible = true;
             btnEnd.Visible = false;
+
+            txtTotalAmount.Clear();
+            txtAmountPaid.Clear();
+            txtChange.Clear();
+
+            rdoHawaiian.Checked = false;
+            rdoItalian.Checked = false;
+            rdoOverload.Checked = false;
+            cbBacon.Checked = false;
+            cbPepperoni.Checked = false;
+            cbCheese.Checked = false;
+            cbBellPepper.Checked = false;
+            rdoSmall.Checked = false;
+            rdoMedium.Checked = false;
+            rdoLarge.Checked = false;
         }
 
         private void btnPay_Click(object sender, EventArgs e)
@@ -101,7 +116,7 @@ namespace activityNanaman
             int amountPaid = int.Parse(txtAmountPaid.Text);
             int totalAmount = int.Parse(txtTotalAmount.Text);
 
-            int change = totalAmount - amountPaid;
+            int change = amountPaid - totalAmount;
             if (amountPaid < totalAmount)
             {
                 txtChange.Text = "Insufficient Amount Paid";

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("activityNanaman")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c1dc2b2bb3d7cec430fcde3e333173db577d2588")]
 [assembly: System.Reflection.AssemblyProductAttribute("activityNanaman")]
 [assembly: System.Reflection.AssemblyTitleAttribute("activityNanaman")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
